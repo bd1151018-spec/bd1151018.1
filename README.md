@@ -1121,7 +1121,7 @@
             );
 
             // Construct mailto URL
-            const mailtoUrl = `mailto:bd1151018@venus.lit.ac.tw?subject=${subject}&body=${body}`;
+            const mailtoUrl = `mailto:bd1151018@venus.lit.edu.tw?subject=${subject}&body=${body}`;
 
             // Open mail app
             window.location.href = mailtoUrl;
