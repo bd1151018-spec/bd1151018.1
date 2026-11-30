@@ -885,7 +885,8 @@
                 proj_1_desc: "Visual exercises on layout balance and color harmony.",
                 proj_2_title: "AI Visual Concept Experiment",
                 proj_2_desc: "Generative AI artwork and fantasy concept explorations.",
-                proj_3_title: "Multimedia Short Video",
+                proj_3_title: "ai.bd1151018.mp4
+            ",
                 proj_3_desc: "ai.bd1151018.mp4",
 
                 section_journey_tag: "MY ROADMAP",
