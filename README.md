@@ -853,7 +853,7 @@
                 skill_tag_exploring: "Exploring",
                 skill_tag_in_progress: "In Progress",
                 skill_tag_native: "Native",
-                skill_tag_tocfl: "Preparing TOCFL A2",
+                skill_tag_tocfl: "Preparing TOCFL ",
                 skill_1_name: "Digital Media Design",
                 skill_1_desc: "Color theory, layout composition & visual design principles",
                 skill_2_name: "AI Tools & Creative AI",
@@ -894,7 +894,14 @@
                 journey_1_title: "Arrival: Digital Multimedia Studies in Taiwan",
                 journey_1_desc: "Began my journey abroad as a freshman in Digital Multimedia at Lee-Ming Institute of Technology.",
                 journey_2_title: "Chinese Intensive & TOCFL A2 Prep",
-                journey_2_desc: "Adapting to Chinese-instruction courses and actively aiming to pass TOCFL A2 certification.",
+                journey_2_desc: "Adapting to Chinese-instruction courses and actively aiming to pass TOCFL
+                
+                
+                
+                
+                
+                
+                certification.",
                 journey_3_title: "Mastering Adobe Illustrator",
                 journey_3_desc: "Practicing vector tools, character illustration, and graphic layout design.",
                 journey_4_title: "Exploring Creative AI Workflows",
@@ -982,7 +989,11 @@
                 proj_2_desc: "การสร้างสรรค์ผลงานแนวคิดด้วย AI",
                 proj_3_title: "วิดีโอมัลติมีเดียสั้น",
                 proj_3_desc: "การตัดต่อวิดีโอพร้อมเอฟเฟกต์เสียง",
-                portfolio_upload_hint: "กำลังจัดเตรียมผลงานใหม่ๆ และจะอัปเดตเร็วๆ นี้!",
+                portfolio_upload_hint: "ai.bd1151018.mp4
+                
+                
+                
+                ",
 
                 section_journey_tag: "MY ROADMAP",
                 section_journey_title: "เส้นทางการเรียนรู้ Journey 🚀",
