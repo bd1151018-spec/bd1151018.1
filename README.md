@@ -461,7 +461,8 @@
                 <button onclick="filterProjects('graphic')" class="project-tab px-4 py-2 rounded-2xl text-xs sm:text-sm font-semibold bg-brand-white dark:bg-brand-darkcard border border-brand-sage/30 text-gray-600 dark:text-gray-300 hover:bg-brand-sage/10 transition">Graphic Design 平面設計</button>
                 <button onclick="filterProjects('art')" class="project-tab px-4 py-2 rounded-2xl text-xs sm:text-sm font-semibold bg-brand-white dark:bg-brand-darkcard border border-brand-sage/30 text-gray-600 dark:text-gray-300 hover:bg-brand-sage/10 transition">Digital Art 數位插畫</button>
                 <button onclick="filterProjects('ai')" class="project-tab px-4 py-2 rounded-2xl text-xs sm:text-sm font-semibold bg-brand-white dark:bg-brand-darkcard border border-brand-sage/30 text-gray-600 dark:text-gray-300 hover:bg-brand-sage/10 transition">AI Creations AI創作</button>
-                <button onclick="filterProjects('video')" class="project-tab px-4 py-2 rounded-2xl text-xs sm:text-sm font-semibold bg-brand-white dark:bg-brand-darkcard border border-brand-sage/30 text-gray-600 dark:text-gray-300 hover:bg-brand-sage/10 transition">Multimedia 影音多媒體</button>
+                <button onclick="filterProjects('ai.bd1151018.mp4
+                ">Multimedia 影音多媒體</button>
             </div>
 
             <!-- Portfolio Grid -->
