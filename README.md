@@ -504,7 +504,8 @@
                 </div>
 
                 <!-- Project Placeholder Card 3 -->
-                <div class="project-item art video bg-brand-white dark:bg-brand-darkcard rounded-3xl overflow-hidden border border-brand-sage/20 dark:border-gray-700 shadow-sm hover:-translate-y-1.5 transition duration-300 flex flex-col">
+                <ai.bd1151018.mp4
+            >
                     <div class="h-48 bg-gradient-to-br from-amber-100 to-brand-pink/20 relative flex items-center justify-center overflow-hidden">
                         <i class="fas fa-film text-4xl text-amber-300"></i>
                         <span class="absolute top-3 right-3 bg-brand-white/80 dark:bg-brand-darkcard/80 backdrop-blur-xs text-[10px] font-bold px-2.5 py-1 rounded-full text-brand-charcoal dark:text-gray-200">Multimedia</span>
@@ -885,8 +886,7 @@
                 proj_2_title: "AI Visual Concept Experiment",
                 proj_2_desc: "Generative AI artwork and fantasy concept explorations.",
                 proj_3_title: "Multimedia Short Video",
-                proj_3_desc: "Video editing and motion project combining audio effects.",
-                portfolio_upload_hint: "New assignments and artworks will be uploaded continuously!",
+                proj_3_desc: "ai.bd1151018.mp4",
 
                 section_journey_tag: "MY ROADMAP",
                 section_journey_title: "Learning Journey 🚀",
